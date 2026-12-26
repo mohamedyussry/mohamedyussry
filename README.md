@@ -271,6 +271,107 @@ I am a seasoned Software Engineer with over **20 years of experience** spanning 
 
 <br/>
 
+---
+
+### 🎨 Interactive UI & Web Design Collection
+
+<div align="center">
+  <p>12 interactive, self-contained Arabic &amp; bilingual web design experiences — click any card to preview live:</p>
+  <p>
+    <a href="https://mohamedyussry.github.io/Design-Collection/" target="_blank">
+      <img src="https://img.shields.io/badge/▶_Open_Live_Gallery-0e75b6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Live Gallery" />
+    </a>
+    <a href="https://github.com/mohamedyussry/Design-Collection" target="_blank">
+      <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+    </a>
+  </p>
+</div>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Brew.html" target="_blank">
+        <img src="assets/designs/brew.jpg" width="100%" alt="Brew — Coffee Customizer" /><br/>
+        <b>☕ Brew — Coffee Customizer</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Burger.html" target="_blank">
+        <img src="assets/designs/burger.jpg" width="100%" alt="Stack — Burger Builder" /><br/>
+        <b>🍔 Stack — Burger Builder</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Gelato.html" target="_blank">
+        <img src="assets/designs/gelato.jpg" width="100%" alt="Gelato — Ice Cream Builder" /><br/>
+        <b>🍦 Gelato — Ice Cream Builder</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Sucre.html" target="_blank">
+        <img src="assets/designs/sucre.jpg" width="100%" alt="Sucré — Cake Customizer" /><br/>
+        <b>🎂 Sucré — Cake Customizer</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Cadeau.html" target="_blank">
+        <img src="assets/designs/cadeau.jpg" width="100%" alt="Cadeau — Gift Box Designer" /><br/>
+        <b>🎁 Cadeau — Gift Box Designer</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Forno.html" target="_blank">
+        <img src="assets/designs/forno.jpg" width="100%" alt="Forno — Pizza Builder" /><br/>
+        <b>🍕 Forno — Pizza Builder</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Petale.html" target="_blank">
+        <img src="assets/designs/petale.jpg" width="100%" alt="Pétale — Bouquet Designer" /><br/>
+        <b>💐 Pétale — Bouquet Designer</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/SABLE.html" target="_blank">
+        <img src="assets/designs/sable.jpg" width="100%" alt="SABLE — Luxury Perfumes" /><br/>
+        <b>🧴 SABLE — Luxury Perfumes</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/RIWAQ.html" target="_blank">
+        <img src="assets/designs/riwaq.jpg" width="100%" alt="RIWAQ — Gulf Abayas" /><br/>
+        <b>🖤 RIWAQ — Gulf Abayas</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/RUKN.html" target="_blank">
+        <img src="assets/designs/rukn.jpg" width="100%" alt="RUKN — Contracting" /><br/>
+        <b>🏗️ RUKN — Contracting</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/Almansouri.html" target="_blank">
+        <img src="assets/designs/almansouri.jpg" width="100%" alt="Omar Almansouri — Law & Consulting" /><br/>
+        <b>⚖️ Almansouri — Law &amp; Consulting</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://mohamedyussry.github.io/Design-Collection/NAWA.html" target="_blank">
+        <img src="assets/designs/nawa.jpg" width="100%" alt="NAWA — Hospital & Healthcare" /><br/>
+        <b>🏥 NAWA — Hospital &amp; Healthcare</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <div align="center">
 
 ### 🛠️ Featured Open Source Highlights
